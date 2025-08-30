@@ -1,0 +1,3 @@
+# AI Reel Generator
+This project uses languages like python, html, css, flask, jinja.
+All the contributions are welcomed...
